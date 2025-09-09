@@ -1,0 +1,88 @@
+<?php
+
+/**
+ *
+ * @package widgets 
+ * @author sergio
+ * @version  0.0.1
+ */
+class Herramientas_Widget extends WP_Widget
+{
+    function __construct()
+    {
+        parent::__construct(false, __('Herramientas Widget', 'textdomain'));
+    }
+
+    function widget($args, $instance)
+    {
+        extract($args);
+        $variables = array(
+            'titulo' => isset($instance['titulo']) ? $instance['titulo'] : 'Herramientas',
+            'mensaje_boton' => isset($instance['mensaje_boton']) ? $instance['mensaje_boton'] : 'Ver todas las herramientas',
+            'page_id' => !empty($instance['page_id']) ? $instance['page_id'] : 0,
+            'cantidad' => isset($instance['cantidad']) ? $instance['cantidad'] : 6
+
+        );
+
+        echo $before_widget;
+        // Código HTML para mostrar el contenido del widget
+?>
+        <section id="herramienta">
+            <?php
+            get_template_part('template/bloque_herramientas_digitales', null, $variables);
+            ?>
+        </section>
+    <?php
+        echo $after_widget;
+    }
+
+    // Método para mostrar el formulario de configuración del widget en el admin
+    function form($instance)
+    {
+        $titulo = isset($instance['titulo']) ? $instance['titulo'] : 'Herramientas';
+        $mensaje_boton = isset($instance['mensaje_boton']) ? $instance['mensaje_boton'] : 'Ver todas las herramientas';
+        $page_id = !empty($instance['page_id']) ? $instance['page_id'] : 0;
+        $cantidad = isset($instance['cantidad']) ? $instance['cantidad'] : 6;
+
+    ?>
+        <p>
+            <label for="<?php echo $this->get_field_id('titulo'); ?>"><?php _e('Título:'); ?></label>
+            <input id="<?php echo $this->get_field_id('titulo'); ?>" name="<?php echo $this->get_field_name('titulo'); ?>" type="text" value="<?php echo esc_attr($titulo); ?>" />
+        </p>
+        <p>
+            <label for="<?php echo $this->get_field_id('mensaje_boton'); ?>"><?php _e('Mensaje botón:'); ?></label>
+            <input id="<?php echo $this->get_field_id('mensaje_boton'); ?>" name="<?php echo $this->get_field_name('mensaje_boton'); ?>" type="text" value="<?php echo esc_attr($mensaje_boton); ?>" />
+        </p>
+        <p>
+            <label for="<?php echo $this->get_field_id('link_url'); ?>">
+                <?php _e('URL del enlace:', 'text_domain'); ?>
+            </label>
+            <?php
+            wp_dropdown_pages(array(
+                'id'               => $this->get_field_id('page_id'),
+                'name'             => $this->get_field_name('page_id'),
+                'selected'         => $page_id,
+                'show_option_none' => __('Ninguna página', 'text_domain'),
+                'class'            => 'widefat',
+            ));
+            ?>
+        </p>
+        <p>
+            <label for="<?php echo $this->get_field_id('cantidad'); ?>"><?php _e('Cantidad:'); ?></label>
+            <input id="<?php echo $this->get_field_id('cantidad'); ?>" name="<?php echo $this->get_field_name('cantidad'); ?>" type="number" value="<?php echo esc_attr($cantidad); ?>" />
+        </p>
+<?php
+        return '';
+    }
+
+    // Método para guardar la configuración del widget
+    function update($new_instance, $old_instance)
+    {
+        $instance = array();
+        $instance['titulo'] = sanitize_text_field($new_instance['titulo']);
+        $instance['mensaje_boton'] = sanitize_text_field($new_instance['mensaje_boton']);
+        $instance['page_id'] = (!empty($new_instance['page_id'])) ? intval($new_instance['page_id']) : 0;
+        $instance['cantidad'] = sanitize_text_field($new_instance['cantidad']);
+        return $instance;
+    }
+}

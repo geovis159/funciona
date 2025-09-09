@@ -1,0 +1,142 @@
+/*   
+Theme Name: gob.bo
+Author: AGETIC
+Version: 1.0
+Description: Es una plantilla para las entidades para entidades públicas
+Tags: plantilla, gob, gob bo
+*/
+
+* {
+    font-family: 'Montserrat';
+  }
+header{
+    background-color: black;
+    color: white;
+}
+
+footer{
+    background-color: white;
+    color: black;
+}
+
+btn-primary{
+    color: green;
+}
+.dark-mode {
+    background-color: #222124;
+}
+.light-mode {
+    background-color: #fff;
+}
+.dark-mode .icono-color{
+    color: #fff;
+}
+.light-mode .icono-color{
+    color: #222124;
+}
+
+.dark-mode h1  {
+    color: #E9ECEF;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+}
+.light-mode h1  {
+    color: #495057;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+}
+.dark-mode h2 {
+    color: #E9ECEF;
+}
+.light-mode h2 {
+    color: #495057;
+}
+.dark-mode h3 {
+    color: #E9ECEF;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+}
+.light-mode h3 {
+    color: #495057;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+}
+.dark-mode h4 {
+    color: #E9ECEF;
+}
+.light-mode h4 {
+    color: #495057;
+}
+.dark-mode h5 {
+    color: #E9ECEF;
+}
+.light-mode h5 {
+    color: #495057;
+}
+.dark-mode h6 {
+    color: #E9ECEF;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 32px;
+}
+.light-mode h6 {
+    color: #495057;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 32px;
+}
+
+.light-mode .titulo-pagina {
+    font-weight: 600;
+    font-size: 40px;
+    color: #343A40;
+}
+
+.dark-mode .titulo-pagina {
+    font-weight: 600;
+    font-size: 40px;
+    color: #E9ECEF;
+}
+
+.dark-mode .fondo-descripcion-sitio {
+    background-color: #495057;
+}
+.light-mode .fondo-descripcion-sitio {
+    background-color: #DEE2E6;
+}
+.dark-mode .texto-descripcion-sitio {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+    color: #E9ECEF;
+}
+.light-mode .texto-descripcion-sitio {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+    color: #343A40;
+}
+
+.light-mode thead {
+    background-color: #E9ECEF;
+}
+.dark-mode thead {
+    background-color: #3C6329;
+}
+.light-mode .titulo-columna {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+}
+
+.dark-mode .titulo-columna {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #DEE2E6;
+}

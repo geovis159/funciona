@@ -1,0 +1,30 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "codigo": "CER-001",
+            "resumen": "Resumen de tramite",
+            "tramite": "Tramite de ejemplo",
+            "dirigido": "dirigido al publico en general",
+            "detalles": "mas detalles",
+            "requisitos": "requisitos",
+            "obtenido": "datos obtenidos",
+            "vigencia": "vigendia del tramite",
+            "costo": "10.00",
+            "url": "#"
+        },
+        {
+            "id": 2,
+            "codigo": "CER-002",
+            "resumen": "Resumen de tramite",
+            "tramite": "Tramite de ejemplo",
+            "dirigido": "dirigido al publico en general",
+            "detalles": "mas detalles",
+            "requisitos": "requisitos",
+            "obtenido": "datos obtenidos",
+            "vigencia": "vigendia del tramite",
+            "costo": "20.00",
+            "url": "#"
+        }
+    ]
+}

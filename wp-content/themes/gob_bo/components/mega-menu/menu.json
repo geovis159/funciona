@@ -1,0 +1,837 @@
+[
+  {
+    "titulo": "Institucional",
+    "columna": [
+      {
+        "submenu": [
+          {
+            "titulo": "Misión, visión y valores",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Declaración de la misión, valores y principios de la entidad",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Explicación de los objetivos estratégicos de la entidad",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Reseña histórica",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Breve historia o reseña  sobre la creación y evolución de la entidad.",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Objetivos institucionales",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Descripción de los objetivos y funciones princi´ales de la entidad.",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "POA",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "POA de la gestión",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Aprobación del POA documento normativo",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Modificaciones al POA vigente",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Evaluación del POA vigente",
+                "icono": "bi bi-download"
+              }
+            ]
+          },
+          {
+            "titulo": "POA Históricos",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "POA histórico con sus modificaciones",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Seguimiento POA históricos",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Evaluación POA históricos",
+                "icono": "bi bi-download"
+              }
+            ]
+          },
+          {
+            "titulo": "Plan Estratéco Institucional",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Diagnósticos",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Objetivos y Estrategias Institucionales",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Presupuesto de las estrategias institucionales",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Resolución Ministerial",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "PEI (descargable)",
+                "icono": "bi bi-download"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Programas y proyectos de inversión",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Listado de programas y proyectos de inversión",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Descripción de proyectos",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Plan de trabajo y cronograma de los proyectos",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Informes de auditoría",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Acceso a los informes de auditoría realizados por la entidad estatal",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Listado de informes de auditoría disponibles para consulta o descarga",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Programa anual de auditoría",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Información sobre las áreas o procesos que serán auditados durante el año",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Fechas programadas para la realización de las auditoria",
+                "icono": "bi bi-download"
+              }
+            ]
+          },
+          {
+            "titulo": "Resultados de auditorías",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Resumen de los resultados obtenidos en las auditorias realizadas",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Acciones tomadas para abordar los hallazgos y mejorar los procesos",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Información sobre auditoria externa",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Resumen de los resultados obtenidos en las auditorías externas realizadas",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Acciones tomadas para abordar los hallaszgos y mejorar los procesos de las audorias externas realizadas",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Plan Estratéco Institucional",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Diagnósticos",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Objetivos y Estrategias Institucionales",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Presupuesto de las estrategias institucionales",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Resolución Ministerial",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "PEI (descargable)",
+                "icono": "bi bi-download"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Memoria Institucional",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Resumen ejecutivo de la memoria institucional",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Listado de memorias intitucionales",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Presupuesto Institucional",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Presupuesto actual aprobado",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Presupuesto aprobado por categoría programática",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Presupuesto aprobado unidad organizacional",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Presupuesto aprobado por grupos de gastos",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Presupuesto por fuente de financiamiento",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Presupuestos Institucionales históricos",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Presupuestos por categoría programática",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Presupuesto aprobado por unidad organizacional",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Listado de memorías institucionales",
+                "icono": "bi bi-download"
+              }
+            ]
+          },
+          {
+            "titulo": "Ejecución Presupuestaria",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Ejecución presupuestaria por categoría programática",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Ejecución presupuestaria por unidad organizacional",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Ejecución presupuestaria por grupo de gasto",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Ejecución presupuestaria por fuente de financiamiento",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Información sobre auditoria externa",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Resumen de los resultados obtenidos en las auditorías externas realizadas",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Acciones tomadas para abordar los hallaszgos y mejorar los procesos de las audorias externas realizadas",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Plan Estratéco Institucional",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Diagnósticos",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Objetivos y Estrategias Institucionales",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Presupuesto de las estrategias institucionales",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "Resolución Ministerial",
+                "icono": "bi bi-download"
+              },
+              {
+                "titulo": "PEI (descargable)",
+                "icono": "bi bi-download"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Adjudicaciones de Bienes y servicios",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Nómina de emoresas que se adjudicaron procesos de contratación de bienes",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Lista de contratos adjudicados de bienes",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Seguimiento de Contratos",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Linea del tiempo que muestra las fases del proceso de contratación",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Documentos de Contrato",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Acceso a los documentos relacionados con cada contrato adjudicado",
+                "icono": "bi bi-download"
+              }
+            ]
+          },
+          {
+            "titulo": "Informes de Seguimieto",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Informes periódicos sobre el avance y cumplimiento de los contratos adjudicados",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Comunicación",
+    "columna": [
+      {
+        "submenu": [
+          {
+            "titulo": "Noticias",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Comunidos de Prensa",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Fotografías",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Multimedia",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Informes",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Autoridades",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Directorio de autoridades",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Publicaciones",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Boletines",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Revistas",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Artículos",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Campañas y Actividades",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Concocatorias a procesos de contratación",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Listado de Convocatorias vigentes de Bienes y Servicios",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Descripción de las Convocatorias",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Documentos de Convocatoria",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Datos y estadísticas",
+    "columna": [
+      {
+        "submenu": [
+          {
+            "titulo": "Datos",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Descripción de datos",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Estadísticas",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Descripción de estadisticas",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Normativa",
+    "columna": [
+      {
+        "submenu": [
+          {
+            "titulo": "Normativa externa",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "CPE",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Tratados Internacionales",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Leyes",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Decretos",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Reglamentos",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Resoluciones",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Normativa interna",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Reglamentos",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Manuales",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Recursos Humanos",
+    "columna": [
+      {
+        "submenu": [
+          {
+            "titulo": "Estructura organizacional - Organigrama",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Nómina de autoridades",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Nómina de servidores y servidores públicos",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Escala salarial",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Manual de Organización y Funciones",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Nombre del área o unidad organizacional",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Dependencia",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Supervisión sobre áreas",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Nivel jerarquico",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Objtevo del área o unidad organizacional",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Funciones y atribuciones",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Perfiles de cargo",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          },
+          {
+            "titulo": "Manuales de procedimiento",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          },
+          {
+            "titulo": "POAIs",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          },
+          {
+            "titulo": "Curso de capacitación",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Oportunidades de empleo",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Requerimiento de personal",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Perfiles requeridos",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Convocatorias de Personal",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Listado de las convocatorias abiertas o proximas a abrirse para distintos puestos y cargos dentro de la entidad estatal",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Proceso de selección",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Explicación del proceso de selección que se llevará a cabo para cubrir las vacantes",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Descripción de las etapas del proceso, como pruebas escritas, entrevistas, evaluaciones, etc.",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Documentación y Requisitos",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Lista de los documentos y requisitos necesarios para participar en las convocatorias",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Comó presentar la documentación y los formatos aceptados",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Formulario de inscripción",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Contacto",
+    "columna": [
+      {
+        "submenu": [
+          {
+            "titulo": "Información de contacto",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          },
+          {
+            "titulo": "Linea gratuita y teléfonos de contacto",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "800 123456 - 220 4321",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Dirección de correo electrónico para consultas generales",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "consultas@gob.bo",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Número de teléfono para contacto general",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "768 12345",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Direcciones de la oficina central y oficinas regionales",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "La Paz calle 1, # 123",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          },
+          {
+            "titulo": "Mapa de ubicación central y sucursales",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Ver todas las direciones",
+                "icono": "bi bi-arrow-right",
+                "url": "direccion"
+              }
+            ]
+          },
+          {
+            "titulo": "Horario de atención al público",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Lunes a Viernes: 8:30 - 12:00 desde 14:30 18:30",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Directorio de personal",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Listado de internos por unidad organizacional",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Direcciones de correo electrónico institucional de contacto para cada funcionario",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Preguntas frecuentes de contacto",
+            "icono": "bi bi-chevron-up",
+            "submenu": [
+              {
+                "titulo": "Preguntas y respuestas frecuentes relacionadas con el contacto con la entidad estatal",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Formulario de contacto",
+                "icono": "bi bi-arrow-right"
+              },
+              {
+                "titulo": "Formulario de denuncias",
+                "icono": "bi bi-arrow-right"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "submenu": [
+          {
+            "titulo": "Redes sociales y medios de comunicación",
+            "icono": "bi bi-chevron-up",
+            "submenu": []
+          }
+        ]
+      }
+    ]
+  }
+]

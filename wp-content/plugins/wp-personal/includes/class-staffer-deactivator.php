@@ -1,0 +1,36 @@
+<?php
+
+/**
+ * Fired during plugin deactivation
+ *
+ * @link       https://www.agetic.gob.bo
+ * @since      1.0.0
+ *
+ * @package    Staffer
+ * @subpackage Staffer/includes
+ */
+
+/**
+ * Fired during plugin deactivation.
+ *
+ * This class defines all code necessary to run during the plugin's deactivation.
+ *
+ * @since      1.0.0
+ * @package    Staffer
+ * @subpackage Staffer/includes
+ * @author     Armando Alvarez <falvarez@agetic.gob.bo>
+ */
+class Staffer_Deactivator {
+
+	/**
+	 * Short Description. (use period)
+	 *
+	 * Long Description.
+	 *
+	 * @since    1.0.0
+	 */
+	public static function deactivate() {
+		flush_rewrite_rules();
+	}
+
+}

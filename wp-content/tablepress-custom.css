@@ -1,0 +1,28 @@
+/* Página de de leyes tabla */
+table tbody a i {
+	color: #000000;
+}
+
+th,
+th a {
+	color: var(--texto-default) !important;
+	text-decoration: none;
+}
+
+table {
+	background-color: var(--background-default) !important;
+}
+
+tr td {
+	border: inherit;
+	background-color: var(--background-default) !important;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 24px;
+	color: var(--texto-default);
+}
+
+table thead tr th {
+	border: inherit;
+	background-color: #E9ECEF !important;
+}

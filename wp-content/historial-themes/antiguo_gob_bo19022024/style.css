@@ -1,0 +1,36 @@
+/*   
+Theme Name: gob.bo
+Author: AGETIC
+Version: 1.0
+Description: Es una plantilla para las entidades para entidades públicas
+Tags: plantilla, gob, gob bo
+*/
+
+* {
+    font-family: 'Montserrat';
+  }
+header{
+    background-color: black;
+    color: white;
+}
+
+footer{
+    background-color: white;
+    color: black;
+}
+
+btn-primary{
+    color: green;
+}
+
+.titulo-pagina {
+    font-weight: 600;
+    font-size: 40px;
+    color: #343A40;
+}
+.titulo-columna {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+}
